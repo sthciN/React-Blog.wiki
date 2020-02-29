@@ -36,3 +36,12 @@ The first are those which are just dummy components for the purpose of presentat
 And the containers folder, on the other hand, holds containers that are in direct access with redux and store. 
 You can dispatch any action only in containers and flow the processed data in the whole app by setting in or selecting from the store.
 
+To dispatch any action, you need to define it in your container folder. To store a global value using redux, you need to have a global reducer in App container and I already injected these global states in the main reducers injector located in the /app directory.
+
+After dispatching, saga catches your action on the fly (if you have already said it to) and it's your middleware time to handle the requests and/or dispatching further actions. 
+
+I have made up a requester in the utils directory and you need to call it with proper URL and options. 
+
+I used the butterfly structure to handle sequential actions and side-effects. 
+
+
