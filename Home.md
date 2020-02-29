@@ -57,6 +57,15 @@ To access your data from the store, there is a createStructureSelector that you 
 Every container has its own reducer and by the help of the `produce` module creates an immutable value in the store and sets it by the payload of the action.
 
 
+# UI Kit
+I found it convenient to use `react-bootstrap`. 
+
+### CSS
+A CSS file containing bootstrap classes is in app/assets/css directory. The font-family is Montserrat and the primary color is #3B2EB2. A global-style.css is also imported in the app.js for any global styling in the future. Besides, for customizing the style of elements I used `react-jss` hooks with a theme as an argument that is provided in the topmost level of the app means `app.js`.
+
+### Theming
+There is a `theme.js` file in utils involving colors and a standard distance that I hire for better use of margin and padding in the app. All other theming-related properties go into it. 
+
 
 
 
