@@ -48,7 +48,13 @@ I used the butterfly structure to handle sequential actions and side-effects.
 
 
 ### Requests
-I have made up a requester in the utils directory and you need to call it with proper URL and options. 
+I have made up a requester in the utils directory and you need to call it with the proper URL and options. 
+
+### Selector
+To access your data from the store, there is a createStructureSelector that you can map it to the props in your container. By making selectors from any scope or domains in your app, your connection to the store will listen to any changes and re-render your component in a defined lifecycle.
+
+### Store
+Every container has its own reducer and by the help of the `produce` module creates an immutable value in the store and sets it by the payload of the action.
 
 
 
