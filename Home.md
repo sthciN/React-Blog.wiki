@@ -31,6 +31,7 @@ I employed React Boilerplate structure with some manipulations.
 You may notice that there are two main directories in the app folder:
 1. components
 2. containers
+
 The first are those which are just dummy components for the purpose of presentation and all the consuming data come from their parents' container through props. 
 And the containers folder, on the other hand, holds containers that are in direct access with redux and store. 
 You can dispatch any action only in containers and flow the processed data in the whole app by setting in or selecting from the store.
